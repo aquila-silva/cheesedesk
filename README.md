@@ -51,3 +51,4 @@ O planejamento detalhado, escopo e regras de negócio do sistema estão document
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/aquilaartz/cheesedesk.git](https://github.com/aquila-silva/cheesedesk.git)# cheesedesk
+# cheesedesk
